@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MED YU MED — Aesthetic &amp; Skin Care Clinic | Bluewaters Island &amp; Dubai Hills</title>
+  <meta name="description" content="Women-owned luxury skin care and aesthetic medicine clinic in Dubai. Lip augmentation, Botox, skin rejuvenation, laser hair removal, and medical facials at Bluewaters Island & Dubai Hills Estate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Editorial Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-brand">MED YU MED</span>
+      <span class="preloader-sub">Bluewaters Island · Dubai Hills Estate</span>
+      <div class="preloader-line"></div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="MED YU MED Home">
+        <span class="brand-mark">MED YU MED</span>
+        <span class="brand-tag">Skin Care Clinic · Dubai</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#treatments">Treatments</a>
+        <a href="#clinic">Atmosphere</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#locations">Locations</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/971521845011" target="_blank" rel="noopener noreferrer" class="btn btn-ghost hide-mobile">
+          WhatsApp
+        </a>
+        <button type="button" class="btn btn-primary open-booking" data-treatment="General Consultation">
+          Book Consultation
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#treatments" class="mobile-link">Treatments</a>
+      <a href="#clinic" class="mobile-link">Atmosphere</a>
+      <a href="#specialists" class="mobile-link">Specialists</a>
+      <a href="#reviews" class="mobile-link">Reviews</a>
+      <a href="#locations" class="mobile-link">Locations</a>
+      <div class="mobile-cta-group">
+        <button type="button" class="btn btn-primary open-booking" data-treatment="General Consultation">
+          Book Consultation
+        </button>
+        <a href="https://wa.me/971521845011" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-status reveal-hero">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Women-Owned Clinic · 4.5 ★ (156 Google Reviews)</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            Precision skin care, tailored to your natural radiance.
+          </h1>
+
+          <p class="hero-lead reveal-hero">
+            At MED YU MED, every protocol begins with an honest clinical assessment—never an upsell. Experience refined aesthetic medicine across Bluewaters Island and Dubai Hills Estate.
+          </p>
+
+          <div class="hero-actions reveal-hero">
+            <button type="button" class="btn btn-primary btn-lg open-booking" data-treatment="General Consultation">
+              Book Your Visit
+            </button>
+            <a href="#treatments" class="btn btn-outline btn-lg">
+              Explore Treatments
+            </a>
+          </div>
+
+          <div class="hero-meta reveal-hero">
+            <div class="meta-item">
+              <span class="meta-label">Hours</span>
+              <span class="meta-value">Daily from 10:00 AM</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Concierge</span>
+              <a href="tel:+971521845011" class="meta-value">+971 52 184 5011</a>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Flagships</span>
+              <span class="meta-value">Bluewaters &amp; Dubai Hills</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-main reveal-scale">
+            <img src="assets/hero-portrait.jpg" alt="Luminous, hydrated skin portrait at MED YU MED Dubai" loading="eager" />
+            <div class="image-shine" aria-hidden="true"></div>
+          </div>
+
+          <div class="hero-image-inset float-slow" data-parallax="0.06">
+            <img src="assets/clinic-interior.jpg" alt="MED YU MED Bluewaters Island minimalist travertine interior" loading="eager" />
+            <div class="inset-caption">
+              <span>Bluewaters Island 6</span>
+              <small>Shop 10 · Dubai</small>
+            </div>
+          </div>
+
+          <div class="hero-rating-card float-reverse">
+            <div class="rating-score">4.5</div>
+            <div class="rating-details">
+              <div class="stars" aria-label="4.5 out of 5 stars">★★★★★</div>
+              <span>156 Verified Reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#marquee" class="scroll-cue" aria-label="Scroll to explore">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Animated Marquee Strip -->
+    <section class="marquee-section" id="marquee" aria-label="Clinic Highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Bluewaters Island 6, Shop 10</span>
+          <span class="sep">✦</span>
+          <span>Dubai Hills Estate 2, Park Lane Tower A</span>
+          <span class="sep">✦</span>
+          <span>Women-Owned Skin Care Clinic</span>
+          <span class="sep">✦</span>
+          <span>Natural-First Aesthetic Philosophy</span>
+          <span class="sep">✦</span>
+          <span>4.5 ★ Rated Across 156 Reviews</span>
+          <span class="sep">✦</span>
+          <span>Tailored Seasonal Combinations</span>
+          <span class="sep">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>Bluewaters Island 6, Shop 10</span>
+          <span class="sep">✦</span>
+          <span>Dubai Hills Estate 2, Park Lane Tower A</span>
+          <span class="sep">✦</span>
+          <span>Women-Owned Skin Care Clinic</span>
+          <span class="sep">✦</span>
+          <span>Natural-First Aesthetic Philosophy</span>
+          <span class="sep">✦</span>
+          <span>4.5 ★ Rated Across 156 Reviews</span>
+          <span class="sep">✦</span>
+          <span>Tailored Seasonal Combinations</span>
+          <span class="sep">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Treatments -->
+    <section class="section treatments-section" id="treatments">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-header-text">
+            <h2>Signature Treatments</h2>
+            <p>
+              Curated medical aesthetics and skin protocols designed around your anatomy, skin barrier, and long-term glow.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter treatments by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="injectables" role="tab" aria-selected="false">Injectables</button>
+            <button type="button" class="filter-btn" data-filter="skin" role="tab" aria-selected="false">Skin &amp; Facials</button>
+            <button type="button" class="filter-btn" data-filter="laser" role="tab" aria-selected="false">Laser</button>
+            <button type="button" class="filter-btn" data-filter="combos" role="tab" aria-selected="false">Combinations</button>
+          </div>
+        </div>
+
+        <div class="treatments-grid" id="treatments-grid">
+          <!-- Card 1: Lip Augmentation -->
+          <article class="treatment-card reveal-up" data-category="injectables">
+            <div class="card-media">
+              <img src="assets/treatment-lips.jpg" alt="Soft, natural lip augmentation at MED YU MED" loading="lazy" />
+              <span class="card-badge">4 Patient Mentions</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Injectables</span>
+                <span>30–45 min</span>
+              </div>
+              <h3>Lip Augmentation</h3>
+              <p>
+                Soft, balanced volume and hydration tailored to your facial proportions—never overdone, always natural.
+              </p>
+              <div class="card-footer">
+                <span class="card-specialist">With Dr. Karina</span>
+                <button type="button" class="text-action open-booking" data-treatment="Lip Augmentation">
+                  Book treatment
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Skin Rejuvenation -->
+          <article class="treatment-card reveal-up" data-category="skin">
+            <div class="card-media">
+              <img src="assets/treatment-facial.jpg" alt="Skin rejuvenation treatment and hydrating serum application" loading="lazy" />
+              <span class="card-badge">Most Requested</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Skin &amp; Facials</span>
+                <span>60 min</span>
+              </div>
+              <h3>Skin Rejuvenation</h3>
+              <p>
+                Deep cellular hydration, texture refinement, and barrier restoration customized to your skin's exact condition.
+              </p>
+              <div class="card-footer">
+                <span class="card-specialist">With Dr. Fariza</span>
+                <button type="button" class="text-action open-booking" data-treatment="Skin Rejuvenation">
+                  Book treatment
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Botox & Harmonization -->
+          <article class="treatment-card reveal-up" data-category="injectables">
+            <div class="card-media">
+              <img src="assets/treatment-botox.jpg" alt="Refined Botox and facial harmonization" loading="lazy" />
+              <span class="card-badge">10 Patient Mentions</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Injectables</span>
+                <span>30 min</span>
+              </div>
+              <h3>Botox &amp; Harmonization</h3>
+              <p>
+                Micro-dosed precision to soften expression lines while preserving natural movement and rested radiance.
+              </p>
+              <div class="card-footer">
+                <span class="card-specialist">Aesthetic Team</span>
+                <button type="button" class="text-action open-booking" data-treatment="Botox & Facial Harmonization">
+                  Book treatment
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Laser Hair Removal -->
+          <article class="treatment-card reveal-up" data-category="laser">
+            <div class="card-media">
+              <img src="assets/treatment-laser.jpg" alt="Modern medical laser suite at MED YU MED" loading="lazy" />
+              <span class="card-badge">13 Patient Mentions</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Laser</span>
+                <span>20–60 min</span>
+              </div>
+              <h3>Laser Hair Removal</h3>
+              <p>
+                Next-generation cooling laser technology calibrated for all skin tones—comfortable, fast, and lasting.
+              </p>
+              <div class="card-footer">
+                <span class="card-specialist">Laser Specialists</span>
+                <button type="button" class="text-action open-booking" data-treatment="Laser Hair Removal">
+                  Book treatment
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Medical Facial Cleaning -->
+          <article class="treatment-card reveal-up" data-category="skin">
+            <div class="card-media">
+              <img src="assets/hero-portrait.jpg" alt="Clear, luminous complexion after medical facial cleaning" loading="lazy" />
+              <span class="card-badge">7 Patient Mentions</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Skin &amp; Facials</span>
+                <span>60 min</span>
+              </div>
+              <h3>Medical Facial Cleaning</h3>
+              <p>
+                Gentle ultrasonic and manual pore purification paired with calming LED therapy for immediate clarity.
+              </p>
+              <div class="card-footer">
+                <span class="card-specialist">Cosmetology Team</span>
+                <button type="button" class="text-action open-booking" data-treatment="Medical Facial Cleaning">
+                  Book treatment
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Seasonal Treatment Combinations -->
+          <article class="treatment-card reveal-up" data-category="combos">
+            <div class="card-media">
+              <img src="assets/treatment-combo.jpg" alt="Curated seasonal treatment combinations and serums" loading="lazy" />
+              <span class="card-badge">Clinic Favorite</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Combinations</span>
+                <span>75–90 min</span>
+              </div>
+              <h3>Treatment Combinations</h3>
+              <p>
+                Our signature multi-step pairings designed to address hydration, tone, and firmness in a single cohesive visit.
+              </p>
+              <div class="card-footer">
+                <span class="card-specialist">Tailored Protocol</span>
+                <button type="button" class="text-action open-booking" data-treatment="Seasonal Treatment Combination">
+                  Book treatment
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinic Atmosphere & Visual Gallery -->
+    <section class="section atmosphere-section" id="clinic">
+      <div class="container">
+        <div class="atmosphere-layout">
+          <div class="atmosphere-copy reveal-up">
+            <h2>Calm architecture. Clinical precision.</h2>
+            <p>
+              From the moment you step into our Bluewaters Island or Dubai Hills Estate suites, every detail is designed to feel serene, private, and unhurried.
+            </p>
+            <p>
+              As a proud women-owned clinic, we believe aesthetic medicine should empower your confidence without pressure—built on transparent advice and gentle hands.
+            </p>
+
+            <div class="stats-row">
+              <div class="stat-box">
+                <span class="stat-number" data-target="156" data-suffix="+">0</span>
+                <span class="stat-label">Verified Google Reviews</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number" data-target="4.5" data-decimals="1">0</span>
+                <span class="stat-label">Average Patient Rating</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number" data-target="2">0</span>
+                <span class="stat-label">Dubai Flagship Clinics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-mosaic">
+            <figure class="gallery-item item-tall reveal-scale" data-parallax="0.04">
+              <img src="assets/clinic-interior.jpg" alt="MED YU MED reception and travertine lounge" loading="lazy" />
+              <figcaption>Bluewaters Island Reception</figcaption>
+            </figure>
+            <figure class="gallery-item reveal-scale" data-parallax="-0.03">
+              <img src="assets/treatment-laser.jpg" alt="Private medical laser and skin suite" loading="lazy" />
+              <figcaption>Private Treatment Suite</figcaption>
+            </figure>
+            <figure class="gallery-item reveal-scale" data-parallax="0.03">
+              <img src="assets/treatment-combo.jpg" alt="Curated clinical serums and tools" loading="lazy" />
+              <figcaption>Tailored Skin Protocols</figcaption>
+            </figure>
+            <figure class="gallery-item item-wide reveal-scale" data-parallax="-0.02">
+              <img src="assets/treatment-facial.jpg" alt="Cosmetologist performing skin rejuvenation" loading="lazy" />
+              <figcaption>Unhurried One-on-One Care</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Specialists (Dark Obsidian Section) -->
+    <section class="section specialists-section" id="specialists">
+      <div class="container">
+        <div class="section-header light reveal-up">
+          <div class="section-header-text">
+            <h2>Meet Our Specialists</h2>
+            <p>
+              Trusted by Dubai residents and visitors alike for gentle technique, anatomical artistry, and honest recommendations.
+            </p>
+          </div>
+        </div>
+
+        <div class="specialists-grid">
+          <article class="specialist-card reveal-up">
+            <div class="specialist-photo">
+              <img src="assets/doctor-portrait.jpg" alt="Dr. Karina — Aesthetic Physician at MED YU MED" loading="lazy" />
+            </div>
+            <div class="specialist-info">
+              <span class="specialist-role">Aesthetic Physician</span>
+              <h3>Dr. Karina</h3>
+              <p class="specialist-bio">
+                Renowned for soft, natural lip enhancements and balanced facial contouring. Every appointment begins with a thorough explanation of anatomy, product choice, and realistic harmony.
+              </p>
+              <blockquote class="specialist-quote">
+                “I wanted a soft, natural enhancement without making my lips look overdone, and she understood exactly what I meant.”
+              </blockquote>
+              <button type="button" class="btn btn-outline-light open-booking" data-treatment="Consultation with Dr. Karina">
+                Request Dr. Karina
+              </button>
+            </div>
+          </article>
+
+          <article class="specialist-card reveal-up">
+            <div class="specialist-photo">
+              <img src="assets/treatment-facial.jpg" alt="Dr. Fariza — Cosmetologist at MED YU MED" loading="lazy" />
+            </div>
+            <div class="specialist-info">
+              <span class="specialist-role">Cosmetologist &amp; Skin Specialist</span>
+              <h3>Dr. Fariza</h3>
+              <p class="specialist-bio">
+                Specializes in bespoke skin rejuvenation and barrier recovery. Known for recommending only what your skin genuinely needs for a smoother, hydrated, healthy glow.
+              </p>
+              <blockquote class="specialist-quote">
+                “She recommended the procedure that suited my skin instead of trying to upsell anything. My skin feels smoother and has a healthy glow.”
+              </blockquote>
+              <button type="button" class="btn btn-outline-light open-booking" data-treatment="Consultation with Dr. Fariza">
+                Request Dr. Fariza
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Stories & Google Reviews -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-header-text">
+            <h2>Patient Stories</h2>
+            <p>
+              Rated 4.5 out of 5 across 156 Google reviews. Here is what patients share about their visits.
+            </p>
+          </div>
+
+          <div class="topic-pills" aria-label="Popular review topics">
+            <span class="topic-pill">Laser hair removal · 13</span>
+            <span class="topic-pill">Botox · 10</span>
+            <span class="topic-pill">Facial cleaning · 7</span>
+            <span class="topic-pill">Lip augmentation · 4</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <div>
+                <h4>Диана Передникова</h4>
+                <span class="review-meta">9 reviews · 3 photos</span>
+              </div>
+              <span class="review-stars" aria-label="5 stars">★★★★★</span>
+            </div>
+            <p class="review-text">
+              “I had my lip filler appointment with Dr. Karina and I'm genuinely happy with the result. I wanted a soft, natural enhancement without making my lips look overdone, and she understood exactly what I meant. Before the procedure she explained everything clearly.”
+            </p>
+            <div class="review-reply">
+              <span>Clinic response:</span> “Thank you so much for such a warm and detailed review!”
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <div>
+                <h4>Katia Doneva</h4>
+                <span class="review-meta">Local Guide · 25 reviews</span>
+              </div>
+              <span class="review-stars" aria-label="5 stars">★★★★★</span>
+            </div>
+            <p class="review-text">
+              “I had such a lovely experience at Med yu Med. From the moment I arrived, everyone was so welcoming and professional. The whole experience felt very comfortable and relaxing, and I was really happy with the results.”
+            </p>
+            <div class="review-reply">
+              <span>Clinic response:</span> “Thank you so much for such a warm and detailed review!”
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <div>
+                <h4>Artur Eremeev</h4>
+                <span class="review-meta">2 reviews · 1 photo</span>
+              </div>
+              <span class="review-stars" aria-label="5 stars">★★★★★</span>
+            </div>
+            <p class="review-text">
+              “I came to Dr. Fariza for a skin rejuvenation treatment and I'm really pleased with the experience. She recommended the procedure that suited my skin instead of trying to upsell anything. My skin feels smoother, more hydrated, and has a healthy glow.”
+            </p>
+            <div class="review-reply">
+              <span>Clinic response:</span> “We are immensely pleased that you appreciated the work of Dr. Fariza.”
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations & Concierge -->
+    <section class="section locations-section" id="locations">
+      <div class="container">
+        <div class="locations-banner reveal-up">
+          <div class="locations-intro">
+            <h2>Two Dubai Destinations</h2>
+            <p>
+              Visit us at Bluewaters Island or Dubai Hills Estate. Both clinics open at 10:00 AM and offer private treatment suites with direct WhatsApp concierge booking.
+            </p>
+            <div class="contact-strip">
+              <a href="tel:+971521845011" class="contact-chip">+971 52 184 5011</a>
+              <a href="https://wa.me/971521845011" target="_blank" rel="noopener noreferrer" class="contact-chip">wa.me/971521845011</a>
+              <a href="https://med-yu-med.ae/" target="_blank" rel="noopener noreferrer" class="contact-chip">med-yu-med.ae</a>
+            </div>
+          </div>
+
+          <div class="locations-cards">
+            <article class="location-card">
+              <span class="location-tag">Flagship 01</span>
+              <h3>Bluewaters Island</h3>
+              <p class="location-address">
+                Bluewaters Island 6, Shop 10<br />
+                Dubai, United Arab Emirates<br />
+                <small>Plus Code: 34GC+QVX</small>
+              </p>
+              <div class="location-actions">
+                <button type="button" class="btn btn-primary open-booking" data-location="Bluewaters Island 6, Shop 10" data-treatment="General Consultation">
+                  Book Bluewaters
+                </button>
+                <a href="https://maps.google.com/?q=MED+YU+MED+Bluewaters+Island+Dubai" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Directions
+                </a>
+              </div>
+            </article>
+
+            <article class="location-card">
+              <span class="location-tag">Flagship 02</span>
+              <h3>Dubai Hills Estate</h3>
+              <p class="location-address">
+                Dubai Hills Estate 2<br />
+                Park Lane Tower A, Retail 2<br />
+                <small>Dubai, United Arab Emirates</small>
+              </p>
+              <div class="location-actions">
+                <button type="button" class="btn btn-primary open-booking" data-location="Dubai Hills Estate 2, Park Lane Tower A" data-treatment="General Consultation">
+                  Book Dubai Hills
+                </button>
+                <a href="https://maps.google.com/?q=Park+Lane+Tower+A+Dubai+Hills+Estate" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Directions
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">MED YU MED</span>
+        <p>Women-owned skin care &amp; aesthetic medicine clinic in Dubai. Opens 10:00 AM.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#treatments">Treatments</a>
+        <a href="#clinic">Atmosphere</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#reviews">Reviews</a>
+        <a href="https://wa.me/971521845011" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+
+      <div class="footer-copy">
+        <span>© 2026 MED YU MED · med-yu-med.ae</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="close-booking" aria-label="Close booking dialog">✕</button>
+      <div class="modal-header">
+        <span class="modal-eyebrow">Concierge Reservation</span>
+        <h3 id="booking-title">Book Your Visit</h3>
+        <p>Select your preferred clinic and treatment. Your request opens directly with our WhatsApp concierge.</p>
+      </div>
+
+      <form id="booking-form" class="booking-form">
+        <div class="form-row">
+          <label for="booking-location">Clinic Location</label>
+          <select id="booking-location" required>
+            <option value="Bluewaters Island 6, Shop 10">Bluewaters Island 6, Shop 10</option>
+            <option value="Dubai Hills Estate 2, Park Lane Tower A">Dubai Hills Estate 2, Park Lane Tower A</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="booking-treatment">Treatment or Specialist</label>
+          <select id="booking-treatment" required>
+            <option value="General Consultation">General Skin Consultation</option>
+            <option value="Lip Augmentation">Lip Augmentation (Dr. Karina)</option>
+            <option value="Skin Rejuvenation">Skin Rejuvenation (Dr. Fariza)</option>
+            <option value="Botox & Facial Harmonization">Botox &amp; Facial Harmonization</option>
+            <option value="Laser Hair Removal">Laser Hair Removal</option>
+            <option value="Medical Facial Cleaning">Medical Facial Cleaning</option>
+            <option value="Seasonal Treatment Combination">Seasonal Treatment Combination</option>
+          </select>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="booking-name">Your Name</label>
+            <input type="text" id="booking-name" placeholder="e.g. Nadia Al Mansoori" required />
+          </div>
+          <div class="form-row">
+            <label for="booking-date">Preferred Date</label>
+            <input type="date" id="booking-date" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="booking-notes">Notes (Optional)</label>
+          <textarea id="booking-notes" rows="2" placeholder="Any skin goals or preferred time after 10:00 AM"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Continue to WhatsApp Concierge
+        </button>
+      </form>
+
+      <div class="booking-success" id="booking-success" hidden>
+        <div class="success-icon">✓</div>
+        <h4>Request Prepared</h4>
+        <p>Your personalized consultation message is ready for MED YU MED WhatsApp (+971 52 184 5011).</p>
+        <a href="https://wa.me/971521845011" id="whatsapp-direct-link" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+          Open WhatsApp Now
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="close-lightbox" aria-label="Close image preview">✕</button>
+    <figure class="lightbox-figure">
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Gallery preview" id="lightbox-img" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
